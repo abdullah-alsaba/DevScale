@@ -19,7 +19,10 @@ const Hero = () => {
                 scaling modern software. Streamline your workflow with
                 AI-powered deployment and real-time observability.
               </p>
-              <button className="btn btn-primary">Get Started</button>
+              <div className='flex gap-3'>
+                <button className="btn btn-primary">Get Started</button>
+                <button className="btn"><img src="./assets/docs.png" alt="" /> View Docs </button>
+              </div>
             </div>
           </div>
         </div>
