@@ -1,16 +1,121 @@
-# React + Vite
+# DevScale 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+DevScale is a modern AI subscription landing page built with React, Tailwind CSS, and DaisyUI. The project focuses on creating a clean, responsive, and user-friendly UI while practicing reusable React components and modern frontend development.
 
-Currently, two official plugins are available:
+![DevScale Mockup](./public/assets/mockup.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 Live Website: https://dev-scale-rouge.vercel.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 GitHub Repository
+
+🔗 Repository: https://github.com/abdullah-alsaba/DevScale
+
+---
+
+## ✨ Features
+
+- Modern responsive landing page
+- Clean and professional UI
+- Built with reusable React components
+- Fully responsive for mobile, tablet, and desktop
+- Styled using Tailwind CSS and DaisyUI
+- Pricing section
+- FAQ accordion section
+- Testimonial cards
+- Responsive navbar
+- Smooth section spacing and layout
+
+---
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- Tailwind CSS
+- DaisyUI
+- JavaScript
+- HTML5
+- CSS3
+
+---
+
+## 📁 Project Structure
+
+```bash
+src/
+├── components/
+│   ├── Details.jsx
+│   ├── FAQ.jsx
+│   ├── Footer.jsx
+│   ├── Hero.jsx
+│   ├── Navbar.jsx
+│   ├── Pricing.jsx
+│   ├── Ratings.jsx
+│   └── Review.jsx
+│
+├── index.css
+└── main.jsx
+```
+
+---
+
+## 🚀 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/abdullah-alsaba/DevScale.git
+```
+
+Go to the project folder:
+
+```bash
+cd DevScale
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Preview
+
+The project includes a modern mockup preview image located at:
+
+```bash
+/public/assets/mockup.png
+```
+
+---
+
+## 🎯 Learning Goals
+
+This project was created to practice:
+
+- React component structure
+- Responsive UI design
+- Tailwind CSS utilities
+- DaisyUI components
+- Clean layout design
+- Frontend project organization
+
+---
+
+## 📬 Contact
+
+If you like this project, feel free to give it a ⭐ on GitHub.
