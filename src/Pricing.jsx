@@ -13,7 +13,7 @@ const Pricing = () => {
           ready.
         </p>
       </div>
-      <div className="flex justify-center gap-4">
+      <div className="flex flex-col lg:flex-row gap-8 justify-center">
         <div className="card w-96 bg-base-100 shadow-sm">
           <div className="card-body">
             <div className="space-y-2">
@@ -46,7 +46,12 @@ const Pricing = () => {
             </div>
           </div>
         </div>
-        <div className="card w-96 bg-base-100 shadow-sm border-2 border-[#4648d4] ">
+        <div className="relative scale-105 -translate-y-2 shadow-2xl card w-96 bg-base-100 border-2 border-[#4648d4] ">
+          <div className="text-center mt-2">
+            <h2 className="absolute -top-4 left-1/2 -translate-x-1/2 inline-block bg-[#4648d4] px-6 py-1 rounded-full font-bold text-white">
+              Most Popular
+            </h2>
+          </div>
           <div className="card-body">
             <div className="space-y-2">
               <h2 className="text-3xl font-bold">Pro</h2>
