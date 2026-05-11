@@ -8,12 +8,14 @@ import FAQ from './FAQ'
 import Pricing from './Pricing'
 import Review from './Review'
 import Ratings from "./Ratings";
+import Details from "./Details";
 
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Navbar></Navbar>
     <Hero />
+    <Details />
     <Ratings />
     <Review />
     <Pricing />
