@@ -13,8 +13,8 @@ const Pricing = () => {
           ready.
         </p>
       </div>
-      <div className="flex flex-col lg:flex-row gap-8 justify-center">
-        <div className="card w-96 bg-base-100 shadow-sm">
+      <div className="flex flex-col lg:flex-row items-center justify-center gap-6">
+        <div className="card w-full max-w-sm bg-base-100 shadow-sm">
           <div className="card-body">
             <div className="space-y-2">
               <h2 className="text-3xl font-bold">Basic</h2>
@@ -46,7 +46,7 @@ const Pricing = () => {
             </div>
           </div>
         </div>
-        <div className="relative scale-105 -translate-y-2 shadow-2xl card w-96 bg-base-100 border-2 border-[#4648d4] ">
+        <div className="relative scale-105 -translate-y-2 shadow-2xl card w-full max-w-sm bg-base-100 border-2 border-[#4648d4] ">
           <div className="text-center mt-2">
             <h2 className="absolute -top-4 left-1/2 -translate-x-1/2 inline-block bg-[#4648d4] px-6 py-1 rounded-full font-bold text-white">
               Most Popular
@@ -86,7 +86,7 @@ const Pricing = () => {
             </div>
           </div>
         </div>
-        <div className="card w-96 bg-base-100 shadow-sm">
+        <div className="card w-full max-w-sm bg-base-100 shadow-sm">
           <div className="card-body">
             <div className="space-y-2">
               <h2 className="text-3xl font-bold">Enterprise</h2>
