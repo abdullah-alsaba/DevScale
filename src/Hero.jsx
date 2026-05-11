@@ -14,7 +14,7 @@ const Hero = () => {
                 Build Better with <br />{" "}
                 <span className="text-[#6366F1]">DevScale</span>
               </h1>
-              <p className="py-6">
+              <p className="py-6 text-xl">
                 The ultimate developer experience for building, shipping, and
                 scaling modern software. Streamline your workflow with
                 AI-powered deployment and real-time observability.
