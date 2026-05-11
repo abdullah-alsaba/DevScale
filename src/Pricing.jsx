@@ -1,4 +1,8 @@
 import "./index.css";
+import { FaRegCheckCircle } from "react-icons/fa";
+import { RxCrossCircled } from "react-icons/rx";
+
+
 
 const Pricing = () => {
   return (
@@ -21,114 +25,26 @@ const Pricing = () => {
               </p>
               <p>For individuals and side projects.</p>
             </div>
-            <ul className="mt-6 flex flex-col gap-2 text-xs">
-              <li>
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="size-4 me-2 inline-block text-success"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span>High-resolution image generation</span>
+            <ul className="mt-6 flex flex-col gap-2 text-xs space-y-3">
+              <li className="flex gap-2">
+                <FaRegCheckCircle className="text-[#4648d4]" />
+                <p>3 Projects</p>
               </li>
-              <li>
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="size-4 me-2 inline-block text-success"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span>Customizable style templates</span>
+              <li className="flex gap-2">
+                <FaRegCheckCircle className="text-[#4648d4]" />
+                <p>Community Support</p>
               </li>
-              <li>
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="size-4 me-2 inline-block text-success"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span>Batch processing capabilities</span>
+              <li className="flex gap-2">
+                <FaRegCheckCircle className="text-[#4648d4]" />
+                <p>Basic Observability</p>
               </li>
-              <li>
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="size-4 me-2 inline-block text-success"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span>AI-driven image enhancements</span>
-              </li>
-              <li className="opacity-50">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="size-4 me-2 inline-block text-base-content/50"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span className="line-through">Seamless cloud integration</span>
-              </li>
-              <li className="opacity-50">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="size-4 me-2 inline-block text-base-content/50"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span className="line-through">
-                  Real-time collaboration tools
-                </span>
+              <li className="flex gap-2 opacity-50">
+                <RxCrossCircled className="text-[#4648d4]" />
+                <p>Custom Domains</p>
               </li>
             </ul>
             <div className="mt-6">
-              <button className="btn btn-primary btn-block">Subscribe</button>
+              <button className="btn btn-block opacity-50">Get Started</button>
             </div>
           </div>
         </div>
