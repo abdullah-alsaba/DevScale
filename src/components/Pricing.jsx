@@ -1,4 +1,4 @@
-import "./index.css";
+import "../index.css";
 import { FaRegCheckCircle } from "react-icons/fa";
 import { RxCrossCircled } from "react-icons/rx";
 

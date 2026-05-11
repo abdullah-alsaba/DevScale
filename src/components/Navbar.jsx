@@ -1,4 +1,4 @@
-import "./index.css";
+import "../index.css";
 const Navbar = () => {
   return (
     <div>
@@ -42,7 +42,6 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end flex gap-3">
-
           <a className="font-bold">Sign In</a>
           <a className="btn btn-primary ">Get Started</a>
         </div>

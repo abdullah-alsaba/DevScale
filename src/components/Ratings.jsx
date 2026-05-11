@@ -1,5 +1,4 @@
-import "./index.css";
-
+import "../index.css";
 const Ratings = () => {
   return (
     <div className="bg-[#f7f8ff]">

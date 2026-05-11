@@ -1,4 +1,4 @@
-import "./index.css";
+import "../index.css";
 import { IoCodeSharp, IoRocketOutline } from "react-icons/io5";
 import { IoMdTrendingUp } from "react-icons/io";
 
